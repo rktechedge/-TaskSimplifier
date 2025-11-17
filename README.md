@@ -75,7 +75,7 @@ This project demonstrates a practical capstone-style multi-agent workflow, deplo
 ## 🛠 Installation (Local)
 
 ```bash
-git clone https://github.com/<your-username>/TaskSimplifier.git
+git clone https://github.com/rktechedge/TaskSimplifier.git
 cd TaskSimplifier
 pip install -r requirements.txt
 ```
@@ -98,9 +98,7 @@ http://localhost:7860
 
 ## 🌐 Live Demo
 
-👉 https://huggingface.co/spaces/<your-space-name>
-
-(Replace with your actual link.)
+👉 [https://huggingface.co/spaces/<your-space-name>](https://huggingface.co/spaces/rktechedge/TaskSimplifier)
 
 ---
 
